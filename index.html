@@ -1,76 +1,23 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#111827">
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="style.css">
-  <title>GuerreroClean · Ticket</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GuerreroClean</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
 </head>
 <body>
 <main class="app">
-  <header class="topbar">
-    <div class="brand"><div class="washer">◉</div><div><h1>GuerreroClean</h1><p>Lavado · Secado · Doblado</p></div></div>
-    <button id="clearBtn" class="ghost" type="button">Limpiar</button>
-  </header>
-
-  <section class="panel">
-    <div class="section-title"><span>Nuevo ticket</span><span id="folio" class="pill"></span></div>
-
-    <label>Cliente
-      <input id="client" type="text" autocomplete="name" placeholder="Nombre del cliente">
-    </label>
-
-    <div class="grid2">
-      <label>Fecha
-        <input id="date" type="date">
-      </label>
-      <label>Hora
-        <input id="time" type="time">
-      </label>
-    </div>
-
-    <div class="add-row">
-      <label>Artículo
-        <select id="item"></select>
-      </label>
-      <label class="qty">Cantidad
-        <input id="qty" type="number" min="0.01" step="0.01" value="1">
-      </label>
-      <button id="addBtn" class="primary" type="button">+ Agregar</button>
-    </div>
-
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Artículo</th><th>Cant.</th><th>Precio</th><th>Subtotal</th><th></th></tr></thead>
-        <tbody id="lines"></tbody>
-      </table>
-      <div id="empty" class="empty">Agrega uno o más artículos al ticket.</div>
-    </div>
-
-    <label>Observaciones
-      <textarea id="notes" rows="2" placeholder="Opcional"></textarea>
-    </label>
-
-    <div class="total"><span>Total</span><strong id="total">$0.00</strong></div>
-
-    <div class="actions">
-      <button id="previewBtn" class="secondary" type="button">Vista previa</button>
-      <button id="generateBtn" class="primary" type="button">Generar imagen</button>
-    </div>
-  </section>
-
-  <section id="previewPanel" class="panel hidden">
-    <div class="section-title">Vista previa</div>
-    <canvas id="ticketCanvas"></canvas>
-    <div class="actions">
-      <button id="downloadBtn" class="secondary" type="button">Guardar PNG</button>
-      <button id="shareBtn" class="primary" type="button">Compartir</button>
-    </div>
-    <p id="shareHint" class="hint">En Android, “Compartir” abrirá el menú del sistema cuando el navegador lo permita.</p>
-  </section>
-</main>
-<script src="app.js"></script>
-</body>
-</html>
+<header class="hero"><div><div class="brand">GUERRERO<span>CLEAN</span></div><p>Lavado · Secado · Doblado</p></div><div class="badge">$20 / KG</div></header>
+<section class="panel form-panel">
+<h2>Nuevo artículo</h2>
+<label>Artículo<select id="item"></select></label>
+<div class="grid"><label>Cantidad<input id="qty" type="number" min="0.01" step="0.01" value="1"></label><label>Unidad<input id="unit" disabled value="Unidad"></label></div>
+<button id="add" class="primary">＋ Agregar artículo</button>
+</section>
+<section class="panel"><div class="section-head"><h2>Artículos</h2><span id="count">0 artículos</span></div><div id="empty" class="empty">Aún no hay artículos en este ticket.</div><div id="items"></div></section>
+<section class="panel totals"><div><span>Subtotal</span><strong id="total">$0.00</strong></div><button id="save" class="primary">Generar ticket</button></section>
+<section id="ticketPanel" class="panel ticket hidden"><div id="ticket"></div><div class="actions"><button id="share" class="primary">💬 Compartir por WhatsApp</button><button id="download" class="secondary">🖼️ Guardar imagen</button></div></section>
+<section class="panel history"><div class="section-head"><h2>Servicios</h2><span id="savedCount">0</span></div><div id="historyList"></div></section>
+</main><script src="app.js"></script>
+</body></html>
