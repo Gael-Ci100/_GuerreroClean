@@ -19,7 +19,7 @@
       <div class="services">Lavado · Secado · Doblado</div>
     </div>
   </div>
-  <div class="kg-price">$20 / KG</div>
+  <div class="machine-icons" aria-label="Lavadora y secadora"><div class="machine washer">W</div><div class="machine dryer">D</div></div>
 </header>
 
 <main class="page">
@@ -31,6 +31,7 @@
     <div><label id="qtyLabel" for="qty">Cantidad (kg)</label><input id="qty" type="number" min="0.01" step="0.01" value="1" inputmode="decimal"></div>
     <div><label>Unidad</label><div id="unit" class="readonly">Kg</div></div>
   </div>
+  <div id="customWrap" class="hidden custom-wrap"><label for="customName">Nombre del artículo</label><input id="customName" type="text" placeholder="Ej. Cortina grande"></div>
   <label for="price">Precio</label>
   <input id="price" type="number" min="0" step="0.01" inputmode="decimal">
   <div class="calc"><span>Importe del artículo</span><strong id="lineTotal">$20.00</strong></div>
