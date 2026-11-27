@@ -1,19 +1,16 @@
-# GuerreroClean v3
-Generador de tickets para GuerreroClean.
+# GuerreroClean v3.1
 
-## Archivos
-- index.html
-- style.css
-- app.js
-- manifest.json
-- README.md
+Versión para GitHub Pages.
 
-## Publicación
-Sube los cinco archivos a la raíz de tu repositorio de GitHub Pages y usa `main` + `/(root)`.
+Incluye:
+- cálculo por Kg con decimales ($20/Kg)
+- artículos por pieza/unidad
+- catálogo ampliado
+- eliminación individual y limpiar ticket
+- cliente y observaciones
+- pendiente/pagado y método de pago
+- ticket visual con folio, fecha, total y entrega 24–48 h
+- historial local
+- compartir/guardar ticket como imagen cuando el navegador lo permite
 
-## Cálculo
-Ropa se calcula por kilogramo: cantidad × precio/kg.
-Los artículos por pieza se calculan: cantidad × precio/unidad.
-
-## Nota
-La lista de catálogo y sus precios se pueden editar en la constante `catalog` de `app.js`.
+Sube los 5 archivos de esta carpeta al repositorio de GitHub Pages reemplazando la versión anterior.
