@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="style.css">
   <meta name="application-version" content="6.4.3">
-  <title>GC Laundry · Servicio · V6.4.3</title>
+  <title>GC Laundry · Servicio · V7.0.0</title>
 </head>
 <body>
   <div id="offlineBar" class="offline-bar hidden">Sin conexión · GuerreroClean sigue disponible con los datos guardados</div>
@@ -43,8 +43,8 @@
         <label class="field-label" for="client">Nombre</label>
         <div class="input-icon"><span>♙</span><input id="client" type="text" placeholder="Nombre del cliente" autocomplete="name"></div>
         <label class="field-label" for="clientRef">Referencia <span class="optional">Opcional</span></label>
-        <input id="clientRef" type="text" placeholder="Mercado, Centro, La Zinca…" autocomplete="off">
-        <div id="refSuggestions" class="suggestions hidden"></div>
+        <div class="reference-wrap"><input id="clientRef" type="text" placeholder="Mercado, Centro, La Zinca…" autocomplete="off" aria-autocomplete="list" aria-controls="refSuggestions">
+        <div id="refSuggestions" class="reference-suggestions hidden" role="listbox"></div></div>
       </section>
 
       <section class="card">
