@@ -12,8 +12,8 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="style.css">
-  <meta name="application-version" content="7.2.0">
-  <title>GC Laundry · Servicio · V7.2.0</title>
+  <meta name="application-version" content="7.2.1">
+  <title>GC Laundry · Servicio · V7.2.1</title>
 </head>
 <body>
   <div id="offlineBar" class="offline-bar hidden">Sin conexión · GuerreroClean sigue disponible con los datos guardados</div>
@@ -107,7 +107,7 @@
       <section class="card stats-comparison"><div class="card-head"><div><span class="eyebrow">COMPARATIVA</span><h2>Contra el periodo anterior</h2></div></div><div id="statsComparison"></div></section>
       <section class="card stats-comparison"><div class="card-head"><div><span class="eyebrow">COMPOSICIÓN</span><h2>Desglose de kilos</h2></div></div><div id="statsBreakdown"></div></section>
       <section class="card stats-comparison"><div class="card-head"><div><span class="eyebrow">DEMANDA</span><h2>Artículos más solicitados</h2></div></div><div id="statsTopItems"></div></section>
-      <section class="card stats-comparison"><div class="card-head"><div><span class="eyebrow">CONFIGURACIÓN</span><h2>Precio por kilogramo</h2></div></div><div class="rate-editor"><label>Nuevo precio por Kg<input id="newKgRate" type="number" min="0.01" step="0.01" placeholder="Ej. 22.00"></label><label>Vigente desde<input id="newKgRateDate" type="date"></label><button id="saveKgRate" class="secondary-btn">Guardar precio</button></div><div id="kgRateHistory"></div><small class="muted-note">Cada ticket conserva el precio por Kg vigente en su fecha. Los importes originales no se modifican.</small></section>
+      <section class="card stats-comparison"><div class="card-head"><div><span class="eyebrow">CONFIGURACIÓN</span><h2>Precio por kilogramo</h2></div></div><div class="rate-editor"><label>Nuevo precio por Kg<input id="newKgRate" type="number" min="0.01" step="0.01" placeholder="Ej. 22.00"></label><label>Vigente desde<input id="newKgRateDate" type="date"></label><button id="saveKgRate" class="rate-save-btn" type="button"><span class="rate-save-icon" aria-hidden="true">✓</span><span>Guardar precio</span><span class="rate-save-arrow" aria-hidden="true">→</span></button></div><div id="kgRateHistory"></div><small class="muted-note">Cada ticket conserva el precio por Kg vigente en su fecha. Los importes originales no se modifican.</small></section>
       <button id="generateStatsPdf" class="primary-btn stats-pdf-btn">Generar informe PDF</button>
       <p class="stats-footnote">Los kilos totales incluyen kilos directos y kilos equivalentes estimados para artículos cobrados por pieza. Los datos se calculan localmente en este dispositivo.</p>
     </section>
