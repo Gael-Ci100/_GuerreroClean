@@ -1,31 +1,28 @@
-# GC Laundry V7.2.1
+# GuerreroClean V8.3.0
 
-Actualización incremental de GuerreroClean.
+Actualización incremental basada en V8.2.2. Mantiene almacenamiento local y compatibilidad con los datos existentes.
 
-## Cambios V7.2.1
-- El informe PDF detecta folios faltantes entre tickets del periodo comparando contra todo el historial local.
-- Inserta el folio faltante en rojo y subrayado en la tabla, con una alerta que aclara que no aparece en el historial.
-- No marca como faltante un folio que exista fuera del periodo o del filtro de pago.
-- Caché del Service Worker actualizada a V7.2.1.
-- Se mejoró el diseño del bloque “Precio por kilogramo”: campos más definidos, mejor jerarquía visual y botón Guardar precio con degradado, icono, estados táctiles y accesibilidad de teclado.
+## Cambios V8.3.0
+- Selector de artículos ordenado alfabéticamente; “Otro artículo” aparece siempre al inicio.
+- Mejor legibilidad y área de selección del selector.
+- Al elegir “Otro artículo” se puede seleccionar Kg, Pieza, Par, Juego, Docena o una unidad personalizada.
+- El cálculo por Kg conserva redondeo a peso entero; otras unidades calculan cantidad por precio.
+- Catálogo de administración ordenado alfabéticamente y con prevención de nombres duplicados.
+- Administración de referencias desde el menú: permite eliminar una referencia de las sugerencias o restaurarla. Los tickets históricos no se modifican.
+- Al editar un ticket, WhatsApp y Guardar imagen guardan primero los cambios pendientes; Guardar actualiza el registro sin compartir ni descargar.
+- Compartir y descargar desde la consulta de solo lectura utilizan el ticket guardado seleccionado, sin pedir artículos ni modificar el historial.
+- Ajuste de tamaño, alineación y estilo minimalista de los tres botones de acción.
+- Caché del Service Worker actualizada a V8.3.0.
 
-## Cambios heredados de V7.2.0
-- Selección de referencias guardadas: el campo recibe únicamente el texto de la referencia, nunca el icono ni la etiqueta de acción.
-- El menú superior se cierra al tocar fuera de él o al pulsar Escape.
-- Nueva sección Estadística con vistas semanal (lunes a domingo), mensual y anual.
-- Indicadores de kilos lavados, ventas registradas y número de tickets.
-- Comparación contra el periodo anterior, con variación absoluta y porcentual.
-- Filtro para todos los tickets, pagados o pendientes.
-- Gráfica de kilos por día, semana o mes según el periodo seleccionado.
-- Los datos se calculan desde el historial local existente; no se borra ni migra el historial.
-- Caché del Service Worker actualizada a V7.2.1.
+## Conservación de datos
+- No se borra el historial ni se recalculan tickets anteriores.
+- Los artículos incluidos en tickets conservan el nombre, unidad, cantidad, precio e importe guardados.
+- El borrado de una referencia afecta solamente las sugerencias; no elimina referencias de tickets históricos.
+- Los datos permanecen en el almacenamiento local del dispositivo. Se recomienda crear una copia de seguridad antes de actualizar.
 
-## Publicación
-Sube el contenido de esta carpeta a la raíz de la rama `main` de GitHub Pages, sustituyendo los archivos de la versión anterior y conservando `icons/`.
+## Validaciones realizadas
+- `node --check app.js`
+- Validación JSON de `manifest.json`
+- Revisión de integridad del ZIP
 
-## Nota sobre estadísticas
-Los kilos consideran solo líneas de artículos cuya unidad es `Kg`. Las ventas suman el total de tickets según el filtro de estado. La comparación utiliza la semana, mes o año calendario inmediatamente anterior. Los datos locales no se sincronizan entre dispositivos.
-
-
-## Base heredada V7.2.0
-Incluye kilos equivalentes por artículos de pieza, historial de precios por Kg, rango personalizado, informe imprimible a PDF y respaldo/restauración TXT con validación y modos reemplazar/combinar.
+No se ejecutó una prueba real de interfaz en Android/Chrome en este entorno. Se recomienda probar creación, edición, guardado automático, compartir, descarga y referencias en el dispositivo antes de publicar.
